@@ -23,13 +23,6 @@ Power BI dashboard analyzing employee attrition patterns and key retention drive
 • Delivered insights to support HR retention strategies  
 🔗 https://github.com/durgeshnandini2006/HR_ATTRITION_DASHBOARD-Major-Project-
 
-**Startup Funding Analysis**  
-Exploratory analysis of Indian startup funding trends across sectors and cities.  
-• Compared funding stages and industry dominance  
-• Highlighted city-wise investment concentration  
-• Identified trends in early-stage vs late-stage funding  
-🔗 https://github.com/durgeshnandini2006/startup_funding_data_cleaning
-
 ---
 
 ## 🎯 Currently Focused On
