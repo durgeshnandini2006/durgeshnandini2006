@@ -26,5 +26,3 @@ Currently, I'm learning **SQL, Python, Power BI, Excel, and AI** while building 
 - 💾 SQL Practice
 
 > **"Turning data into insights and ideas into impact."** ✨
-```
-
