@@ -1,6 +1,7 @@
-# Hi there, I'm Durgesh Nandini👋
+```markdown
+# Hi there, I'm Durgesh Nandini 👋
 
-### 🚀 Aspiring Data Analyst
+### 🚀 Aspiring Data Analyst | Exploring AI
 
 I'm a B.Tech (IT) student passionate about transforming data into meaningful insights and building intelligent, data-driven solutions.
 
@@ -26,3 +27,5 @@ Currently, I'm learning **SQL, Python, Power BI, Excel, and AI** while building 
 - 💾 SQL Practice
 
 > **"Turning data into insights and ideas into impact."** ✨
+```
+
