@@ -1,4 +1,3 @@
-```markdown
 # Hi there, I'm Durgesh Nandini 👋
 
 ### 🚀 Aspiring Data Analyst | Exploring AI
