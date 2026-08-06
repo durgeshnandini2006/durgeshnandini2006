@@ -1,40 +1,28 @@
-## About Me
-# Durgesh Nandini  
-**Data Analyst | SQL • Python • Power BI**
+# Hi there, I'm Durgesh Nandini👋
 
-Helping businesses make data-driven decisions through analysis, visualization, and clear insights.
+### 🚀 Aspiring Data Analyst
 
----
+I'm a B.Tech (IT) student passionate about turning data into meaningful insights and solving real-world problems with data.
 
-## 🛠 Core Skills
-**Analysis & Querying:** SQL, MySQL  
-**Programming:** Python (Pandas, NumPy)  
-**Visualization:** Power BI  
-**Productivity:** Excel  
+Currently, I'm learning **SQL, Python, Power BI, Excel, and Data Structures & Algorithms** while building hands-on projects to strengthen my analytical and problem-solving skills.
 
----
+## 🌱 Currently Learning
+- SQL
+- Python
+- Power BI
+- Excel
+- Data Structures & Algorithms
 
-## 📌 Selected Work
+## 🛠️ Tech Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
+</p>
 
-**HR Attrition Analysis**  
-Power BI dashboard analyzing employee attrition patterns and key retention drivers.  
-• Analyzed attrition across departments and experience levels  
-• Identified compensation and tenure as key churn factors  
-• Delivered insights to support HR retention strategies  
-🔗 https://github.com/durgeshnandini2006/HR_ATTRITION_DASHBOARD-Major-Project-
+## 📂 Featured Areas
+- 📊 Data Analytics Projects
+- 📈 Power BI Dashboards
+- 🐍 Python Projects
+- 💾 SQL Practice
+- 🚀 Continuous Learning
 
----
-
-## 🎯 Currently Focused On
-- Writing efficient and readable SQL queries  
-- Improving data storytelling with dashboards  
-- Building end-to-end analytics projects  
-
----
-
-## 🔗 Connect  
-LinkedIn: https://www.linkedin.com/in/durgesh-nandini-29771b28a
-
----
-
-💡 **Fun fact:** I don’t trust insights until the SQL query runs twice.
+> **"Turning data into insights, one project at a time."** 📊
